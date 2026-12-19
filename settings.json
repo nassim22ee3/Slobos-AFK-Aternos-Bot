@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "AFK",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "Nassimbot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "Tidjlabineworld.aternos.me",
+    "port": 49231,
     "version": "",
     "try-creative": false
   },
